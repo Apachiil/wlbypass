@@ -6,7 +6,7 @@
 
 # #### #### #### #### #### #### #### #### #### #### #### #### #### #### #### ####
 # ---> Comment: 🦈 wlBypass [CidVpn] >>> by 4qLA---
-# ---> Update: 03:00:45 [GMT+0500] | 20.12.2026
+# ---> Update: 03:30:40 [GMT+0500] | 20.12.2026
 # ---> Source: github.com/CidVpn/cid-vpn-config
 # ---> RAW: gitverse.ru/api/repos/cid-uskoritel/cid-white/raw/branch/master/whitelist.txt
 # #### #### #### #### #### #### #### #### #### #### #### #### #### #### #### ####
