@@ -6,7 +6,7 @@
 
 # #### #### #### #### #### #### #### #### #### #### #### #### #### #### #### ####
 # ---> Comment: 🦈 wlBypass [igareck] >>> by 4qLA---
-# ---> Update: 01:00:46 [GMT+0500] | 23.12.2026
+# ---> Update: 01:30:38 [GMT+0500] | 23.12.2026
 # ---> Source: github.com/igareck/vpn-configs-for-russia
 # ---> RAW: raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/WHITE-CIDR-RU-all.txt
 # #### #### #### #### #### #### #### #### #### #### #### #### #### #### #### ####
@@ -17,18 +17,13 @@ vless://00000000-0000-0000-0000-000000000000@127.0.0.1:1?security=none#shark.qla
 vless://00000000-0000-0000-0000-000000000000@127.0.0.1:1?security=none#🌐🛡️wlBypass [igareck]
 vless://00000000-0000-0000-0000-000000000000@127.0.0.1:1?security=none#🟣🦈БЕЛЫЕ СПИСКИ НИЖЕ🦈🟣
 
-vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?type=grpc&security=reality&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&sid=aabb&sni=dl.google.com&mode=gun&serviceName=grpc-tunnel&fp=chrome#%F0%9F%87%B3%F0%9F%87%B4%20Norway%20%7C%20%5B%2ACIDR%5D
-vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?type=grpc&security=reality&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&sid=aabb&sni=dl.google.com&mode=gun&serviceName=grpc-tunnel&fp=edge#%F0%9F%87%B3%F0%9F%87%B4%20Norway%20%7C%20%5B%2ACIDR%5D
-vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?type=grpc&security=reality&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&sid=aabb&sni=dl.google.com&mode=gun&serviceName=grpc-tunnel&fp=ios#%F0%9F%87%B3%F0%9F%87%B4%20Norway%20%7C%20%5B%2ACIDR%5D
-vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?type=grpc&security=reality&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&sid=aabb&sni=dl.google.com&mode=gun&serviceName=grpc-tunnel&fp=qq#%F0%9F%87%B3%F0%9F%87%B4%20Norway%20%7C%20%5B%2ACIDR%5D
-vless://f0797a52-285f-4ef0-98fe-4f24da9cd2d4@renderer-bridge-1-707.mirra.now:443?sni=renderer-bridge-1-707.mirra.now&alpn=h2&type=grpc&serviceName=VideoRenderer&security=tls&fp=firefox#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%5B%2ACIDR%5D
+vless://f0797a52-285f-4ef0-98fe-4f24da9cd2d4@renderer-bridge-1-707.mirra.now:443?sni=renderer-bridge-1-707.mirra.now&alpn=h2&type=grpc&serviceName=VideoRenderer&security=tls&fp=chrome#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%5B%2ACIDR%5D
+vless://f0797a52-285f-4ef0-98fe-4f24da9cd2d4@renderer-bridge-1-707.mirra.now:443?sni=renderer-bridge-1-707.mirra.now&alpn=h2&type=grpc&serviceName=VideoRenderer&security=tls&fp=edge#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%5B%2ACIDR%5D
+vless://f0797a52-285f-4ef0-98fe-4f24da9cd2d4@renderer-bridge-1-707.mirra.now:443?sni=renderer-bridge-1-707.mirra.now&alpn=h2&type=grpc&serviceName=VideoRenderer&security=tls&fp=qq#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%5B%2ACIDR%5D
 vless://f0797a52-285f-4ef0-98fe-4f24da9cd2d4@renderer-bridge-1-707.mirra.now:443?sni=renderer-bridge-1-707.mirra.now&alpn=h2&type=grpc&serviceName=VideoRenderer&security=tls&fp=safari#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%5B%2ACIDR%5D
 vless://f0797a52-285f-4ef0-98fe-4f24da9cd2d4@renderer-bridge-1-707.mirra.now:443?type=grpc&security=tls&sni=renderer-bridge-1-707.mirra.now&mode=gun&serviceName=VideoRenderer&fp=firefox#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%5B%2ACIDR%5D
-vless://f0797a52-285f-4ef0-98fe-4f24da9cd2d4@renderer-bridge-1-707.mirra.now:443?type=grpc&security=tls&sni=renderer-bridge-1-707.mirra.now&mode=gun&serviceName=VideoRenderer&fp=ios#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%5B%2ACIDR%5D
-vless://f0797a52-285f-4ef0-98fe-4f24da9cd2d4@renderer-bridge-1-707.mirra.now:443?sni=renderer-bridge-1-707.mirra.now&alpn=h2&type=grpc&serviceName=VideoRenderer&security=tls&fp=android#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%5B%2ACIDR%5D
-vless://f0797a52-285f-4ef0-98fe-4f24da9cd2d4@renderer-bridge-1-707.mirra.now:443?sni=renderer-bridge-1-707.mirra.now&alpn=h2&type=grpc&serviceName=VideoRenderer&security=tls&fp=chrome#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%5B%2ACIDR%5D
-vless://f0797a52-285f-4ef0-98fe-4f24da9cd2d4@renderer-bridge-1-707.mirra.now:443?sni=renderer-bridge-1-707.mirra.now&alpn=h2&type=grpc&serviceName=VideoRenderer&security=tls&fp=edge#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%5B%2ACIDR%5D
+vless://f0797a52-285f-4ef0-98fe-4f24da9cd2d4@renderer-bridge-1-707.mirra.now:443?type=grpc&security=tls&sni=renderer-bridge-1-707.mirra.now&mode=gun&serviceName=VideoRenderer&fp=safari#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%5B%2ACIDR%5D
+vless://f0797a52-285f-4ef0-98fe-4f24da9cd2d4@renderer-bridge-1-707.mirra.now:443?sni=renderer-bridge-1-707.mirra.now&alpn=h2&type=grpc&serviceName=VideoRenderer&security=tls&fp=firefox#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%5B%2ACIDR%5D
 vless://f0797a52-285f-4ef0-98fe-4f24da9cd2d4@renderer-bridge-1-707.mirra.now:443?type=grpc&security=tls&sni=renderer-bridge-1-707.mirra.now&mode=gun&serviceName=VideoRenderer&fp=android#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%5B%2ACIDR%5D
+vless://f0797a52-285f-4ef0-98fe-4f24da9cd2d4@renderer-bridge-1-707.mirra.now:443?type=grpc&security=tls&sni=renderer-bridge-1-707.mirra.now&mode=gun&serviceName=VideoRenderer&fp=ios#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%5B%2ACIDR%5D
 vless://f0797a52-285f-4ef0-98fe-4f24da9cd2d4@renderer-bridge-1-707.mirra.now:443?type=grpc&security=tls&sni=renderer-bridge-1-707.mirra.now&mode=gun&serviceName=VideoRenderer&fp=qq#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%5B%2ACIDR%5D
-vless://f0797a52-285f-4ef0-98fe-4f24da9cd2d4@renderer-bridge-1-707.mirra.now:443?type=grpc&security=tls&sni=renderer-bridge-1-707.mirra.now&mode=gun&serviceName=VideoRenderer&fp=safari#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%5B%2ACIDR%5D
-vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?type=grpc&security=reality&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&sid=aabb&sni=dl.google.com&mode=gun&serviceName=grpc-tunnel&fp=safari#NO%20GEO%20%5B%2ACIDR%5D
