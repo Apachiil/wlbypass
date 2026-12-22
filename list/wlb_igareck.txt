@@ -6,7 +6,7 @@
 
 # #### #### #### #### #### #### #### #### #### #### #### #### #### #### #### ####
 # ---> Comment: 🦈 wlBypass [igareck] >>> by 4qLA---
-# ---> Update: 21:30:41 [GMT+0500] | 22.12.2026
+# ---> Update: 22:00:48 [GMT+0500] | 22.12.2026
 # ---> Source: github.com/igareck/vpn-configs-for-russia
 # ---> RAW: raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/WHITE-CIDR-RU-all.txt
 # #### #### #### #### #### #### #### #### #### #### #### #### #### #### #### ####
